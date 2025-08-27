@@ -1,0 +1,7 @@
+pytesseract
+Pillow
+appwrite
+requests
+transformers[torch]
+accelerate
+sentencepiece
